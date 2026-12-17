@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Megu | Student Portfolio</title>
+<style>
+:root{--navy:#10233f;--blue:#2457a6;--pale:#eef4ff;--ink:#1d2939;--muted:#667085;--white:#fff}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f7f9fc;color:var(--ink);line-height:1.65}
+header{background:linear-gradient(135deg,#10233f,#2457a6);color:white;padding:58px 20px 48px;text-align:center}
+header h1{font-size:clamp(2.2rem,6vw,3.6rem);margin:0 0 8px}
+header p{margin:5px auto;max-width:720px;color:#e3ecff}
+nav{position:sticky;top:0;background:white;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:12px;box-shadow:0 2px 12px #10233f12;z-index:5}
+nav a{color:var(--navy);text-decoration:none;padding:7px 12px;border-radius:20px;font-size:.92rem}
+nav a:hover{background:var(--pale)}
+main{max-width:1000px;margin:28px auto;padding:0 18px}
+section{background:white;border:1px solid #e6ebf2;border-radius:16px;padding:26px;margin:18px 0;box-shadow:0 6px 24px #10233f08}
+h2{color:var(--navy);margin:0 0 14px;font-size:1.5rem}
+h3{color:var(--blue);margin:0 0 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.item{background:#f8faff;border:1px solid #e5ecf8;border-radius:12px;padding:17px}
+.item p{margin:6px 0 0;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:var(--pale);color:#214d91;padding:6px 11px;border-radius:18px;font-size:.9rem}
+.small{color:var(--muted);font-size:.92rem}
+footer{text-align:center;padding:25px;color:var(--muted)}
+a{color:var(--blue)}
+@media(max-width:600px){section{padding:20px}nav{gap:2px}nav a{font-size:.82rem;padding:6px 9px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Megu</h1>
+  <p>B.Tech Student | Artificial Intelligence & Machine Learning</p>
+  <p>Interested in building practical technology solutions through software and embedded systems.</p>
+</header>
+<nav>
+  <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a>
+  <a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#achievements">Achievements</a>
+</nav>
+<main>
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a B.Tech student in Artificial Intelligence and Machine Learning. I enjoy learning programming, exploring emerging technologies, and developing projects that address practical problems. I am continuously improving my technical and teamwork skills through academic projects, training, and college activities.</p>
+</section>
+<section id="education">
+  <h2>Education</h2>
+  <div class="item">
+    <h3>Bachelor of Technology – Artificial Intelligence and Machine Learning</h3>
+    <p> KPR College of Engineering and Technology</p>
+    <p class="small">Currently pursuing</p>
+  </div>
+</section>
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <div class="tags">
+    <span class="tag">C Programming</span><span class="tag">Python</span>
+    <span class="tag">HTML</span><span class="tag">CSS</span>
+    <span class="tag">Flask (Learning)</span><span class="tag">ESP32 / Arduino IDE</span>
+    <span class="tag">Power BI (Training)</span>
+  </div>
+</section>
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="item">
+      <h3>Smart College Bus Management System</h3>
+      <p>A web-based concept for college bus tracking and crowd management. Planned modules include crowd prediction, passenger-capacity monitoring, seat-vacancy alerts, alternative-bus suggestions, and lost-item reporting.</p>
+      <p class="small">Technologies: Python, Flask, SQLite, HTML, CSS</p>
+    </article>
+    <article class="item">
+      <h3>FireGuard – Electrical Panel Safety</h3>
+      <p>An ESP32-based monitoring prototype concept for electrical-panel safety. It brings together sensor readings such as temperature, smoke, flame, voltage, and current, with local alerts and display output.</p>
+      <p class="small">Technologies: ESP32, Arduino IDE, sensors, LCD, buzzer, LEDs</p>
+    </article>
+    <article class="item">
+      <h3>Bloom2Gloom – Waste to Wealth</h3>
+      <p>A decorative lamp made using reused jute materials, demonstrating a creative approach to reusing waste and promoting sustainable design. Presented at a college project expo.</p>
+      <p class="small">Focus: Sustainability, creative design, teamwork</p>
+    </article>
+  </div>
+</section>
+<section id="certifications">
+  <h2>Certifications & Training</h2>
+  <div class="grid">
+    <article class="item">
+      <h3>Introduction to Power BI</h3>
+      <p>Microsoft Learn training covering introductory data analysis and data visualisation concepts.</p>
+      <p class="small">Add your achievement/badge link or certificate image here if available.</p>
+    </article>
+    <article class="item">
+      <h3>Workshops & Technical Learning</h3>
+      <p>Participation in technical learning activities and workshops.</p>
+      <p class="small">Add the exact workshop title, organiser, and date when available.</p>
+    </article>
+  </div>
+</section>
+<section id="achievements">
+  <h2>Achievements & Activities</h2>
+  <ul>
+    <li>Participated in a college-level hackathon as a team member.</li>
+    <li>Played on a football team for three years and was part of a district-winning team for two consecutive years.</li>
+    <li>Active in college technical-club activities and project-expo organisation.</li>
+    <li>Participated in NCC and social-service activities.</li>
+  </ul>
+</section>
+<section id="contact">
+  <h2>Contact</h2>
+  <p>For academic and project-related communication:</p>
+  <p><strong>Email:</strong> Add your professional email address</p>
+  <p><strong>GitHub:</strong> Add your GitHub profile link</p>
+  <p class="small">Before publishing, replace the contact placeholders with details you want to make public.</p>
+</section>
+</main>
+<footer>© 2026 Megu · Student Portfolio</footer>
+</body>
+</html>
